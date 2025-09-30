@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <marquee direction="left">
+        <centre>
+            <h1>Course Registration Form-TAP Academy</h1>
+
+        </centre>
+    </marquee>
+    <form action="asset-6/index1.html">
+
+    
+        <fieldset>
+            <legend>Personal Details</legend>
+            <table>
+                <tr>
+                    <td>
+                        <label>First Name</label>
+                    </td>
+                    <td>
+                        <input type="text" name="FN" required placeholder="Ex: Rohit" size="15" maxlength="10">
+                    </td>
+                </tr>
+                <tr>
+                    <td><label>
+                        Surname
+                    </label></td>
+                    <td><input type="text" name="LN" required placeholder="Ex: Ravinder" size="15"></td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Mobile Number</label>
+                    </td>
+                    <td>
+                        <input type="tel" name="mob" required plcaholder="99870 98789" size="15">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Email-ID</label>
+                    </td>
+                    <td>
+                        <input type="email" name="mail"  required placeholder="Ex: rohit12@gmail.com" size="15">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Password</label>
+                    </td>
+                    <td>
+                        <input type="password" name="pwd" required placeholder="min 5 characters" size="15">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Confirm Password</label>
+                    </td>
+                    <td>
+                        <input type="password" name="cmpwd"  required placeholder="min 5 characters" size="15">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>DOB</label>
+                    </td>
+                    <td>
+                        <input type="date"  required name="dob">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Gender</label>
+                    </td>
+                    <td>
+                        <input type="radio" name="gender" value="M">Male
+                        <input type="radio" name="gender" value="F">Female
+                        <input type="radio" name="gender" value="C">Custom
+
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>
+                            Select Country
+                        </label>
+                    </td>
+                    <td>
+                        <select name="country">
+                            <option name="INDIA">INDIA</option>
+                            <option name="JAPAN">JAPAN</option>
+                            <option name="AUSTRALIA">AUSTRALIA</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Upload Picture</label>
+                    </td>
+                    <td><input type="file" name="pic"></td>
+                    
+                </tr>
+                <tr>
+                    <td><input type="reset"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <label>Course Details </label>
+            <label>Select Course</label>
+            <select name="course">
+                <option name="jfs">Java Full-Stack Development</option>
+                <option name="pfs">Python Full-Stack Development</option>
+                <option name="ds">Data Science</option>
+                <option name="da">Data Analytics</option>
+                <option nmae="am">AI-ML</option>
+            </select>
+            <label>Delivery Mode :</label>
+            <input type="checkbox" name="mode1" value="ON">Online
+            <input type="checkbox" name="mode2" value="OFF">Offline
+            <label>Comments</label><br>
+            <textarea rows="4" cols="40"></textarea>
+        </fieldset>
+        <img src="https://t4.ftcdn.net/jpg/17/06/75/41/360_F_1706754152_O4do3u4YcXtAfUdivnJiQlGYhbJP1bAY.jpg"
+         height="75" width="75" type="input">
+    </form>
+</body>
+</html>
+
+
